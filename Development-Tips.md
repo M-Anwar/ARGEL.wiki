@@ -5,7 +5,7 @@ To install Nodemon, type in the following command:
 
 `npm install -g nodemon`
 
-This will install it globally to your computer, then to start the Node.js web server type in:
+This will install it globally to your computer, then to start the Node.js web server type from your web application folder:
 
 `nodemon`
 
