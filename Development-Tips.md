@@ -7,6 +7,6 @@ To install Nodemon, type in the following command:
 
 This will install it globally to your computer, then to start the Node.js web server type in:
 
-'nodemon' 
+`nodemon`
 
 This will automatically find the app and run the server, watching for any changes in the code and immediately restarting if so.
