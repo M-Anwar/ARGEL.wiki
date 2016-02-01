@@ -1,5 +1,5 @@
 ## Nodemon for re-running node.js server on file change
-During development if you want to automatically restart your server when a file change is made, so you can immediately see your changes as you develop, then download Node Demon - https://github.com/remy/nodemon.
+During development if you want to automatically restart your server when a file change is made, so you can immediately see your changes as you develop, then download Nodemon - https://github.com/remy/nodemon.
 
 To install Nodemon, type in the following command:
 
