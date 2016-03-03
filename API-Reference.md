@@ -20,6 +20,13 @@ For a front end application showing the recommended ad, this is typically the on
         pythonDebug: Debug output from python process
     }
 
+### GET api/getsessioninfo/:id
+### GET api/getsessionimage/:id
+### GET api/getads
+### GET api/getads/:id
+### GET api/getadsloc/:lat/:lng
+### POST api/postrecommendation
+
 ## Persistent Authentication
 You want persistent authentication if you require access to restricted resources or require alternate behavior. For example authenticated requests to /fetchAd will return recommendations only on ads that the authenticated user has on their accounts.
 
