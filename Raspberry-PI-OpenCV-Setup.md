@@ -2,6 +2,8 @@ This document highlights the procedures undertaken to setup and run OpenCV on th
 
 1. Download the latest .deb package of OpenCV. This includes the required pre-compiled libraries for OpenCV. It is possible to build OpenCV directly, but this process can take 3+ hours and nobody got time for that. 
 
+ https://github.com/Nolaan/libopencv_24/releases
+
 2. FTP the .deb package to any directory of the PI (the home directory works fine)
 
 3. Install the .deb package by typing the following commands
