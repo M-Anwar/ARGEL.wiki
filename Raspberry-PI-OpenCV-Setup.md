@@ -37,7 +37,7 @@ sudo apt-get install libatlas-base-dev gfortran
 pip install numpy
 ```
 
-8. All required dependencies should be installed now, to test create in the python interactive console type
+8. All required dependencies should be installed now, to test it, type in the python interactive console
  ``` 
 from cv2 import cv
 ```
